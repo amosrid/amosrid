@@ -2,7 +2,7 @@
 
 **Web Developer** building practical web applications with **TypeScript, Next.js, JavaScript, PHP, and Laravel**.
 
-- Portfolio & Case Studies: [github.com/amosrid/portfolio](https://github.com/amosrid/portfolio) *(separate web portfolio repo — add live Vercel URL after deploy)*
+- Portfolio Website: [portfolio-lake-nine-44.vercel.app](https://portfolio-lake-nine-44.vercel.app) ([Source](https://github.com/amosrid/portfolio))
 - LinkedIn: [linkedin.com/in/amos-priyadi](https://www.linkedin.com/in/amos-priyadi)
 
 ## Featured Projects
